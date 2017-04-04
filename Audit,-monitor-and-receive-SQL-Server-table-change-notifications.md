@@ -1,4 +1,3 @@
-# Audit, monitor and receive SQL Server table change notifications
 SqlTableDependency is a high-level C# component to used to audit, monitor and receive notifications on SQL Server's record table changes.
 
 For any record table change, insert update or delete, a notification *containing values for the record **inserted**, **changed** or **deleted **is received from SqlTableDependency. This notification contains the update values int the database table.
