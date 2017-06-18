@@ -1,7 +1,8 @@
-Notification's filter condition based on record value can be achieve using the way showed below.
+Notification's filter condition based on record value can be achieve using the ways showed below.
 
 [![IMAGE ALT TEXT HERE](http://img.youtube.com/vi/hBwGTTfTs3g.jpg)](https://youtu.be/hBwGTTfTs3g)
 
+## Using SqlTableDependencyFilter
 Let's assume a C# model as:
 ```C#
 public class Category
