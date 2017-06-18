@@ -1,6 +1,6 @@
 Notification's filter condition based on record value can be achieve using the ways showed below.
 
-[![IMAGE ALT TEXT HERE](http://img.youtube.com/vi/hBwGTTfTs3g.jpg)](https://youtu.be/hBwGTTfTs3g)
+[![IMAGE ALT TEXT HERE](http://img.youtube.com/vi/hBwGTTfTs3g/0.jpg)](http://www.youtube.com/watch?v=hBwGTTfTs3g)
 
 ## Using SqlTableDependencyFilter
 Let's assume a C# model as:
