@@ -1,0 +1,1 @@
+Code First Data Annotations to map model with database table. 
