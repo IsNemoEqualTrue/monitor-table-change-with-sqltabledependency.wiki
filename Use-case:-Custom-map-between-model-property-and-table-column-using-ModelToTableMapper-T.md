@@ -24,7 +24,7 @@ mapper.AddMapping(c => c.Name, "First Name");
 mapper.AddMapping(c => c.Surname, "Last Name");
 
 var tableName = "Customers";
-var tableDependency = new OracleTableDependency<Customer>(connectionString, tableName, mapper);
+var tableDependency = new SqlTableDependency<Customer>(connectionString, tableName, mapper);
 tableDependency.OnChanged += TableDependency_Changed;
 tableDependency.Start();
 ```
