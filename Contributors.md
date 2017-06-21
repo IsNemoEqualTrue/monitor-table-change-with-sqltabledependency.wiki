@@ -19,4 +19,3 @@ He found by himself the correct solution of this issue.
 For .NET CORE migration special thanks to Andrea Luciano Ninni, https://www.linkedin.com/in/andrea-luciano-ninni-25713010b/. He started the migration to CORE, finding all compatibility issues and suggesting me how to overcome all. Anyone using SqlTableDependency CORE edition, must be thankful to Andrea.
 ***
 For resolution of https://tabledependency.codeplex.com/workitem/72 thanks to Francesco Capaldi, Senior Software Developer @ Apiweb s.r.l. <f.capaldi@apiweb.info>
-***
