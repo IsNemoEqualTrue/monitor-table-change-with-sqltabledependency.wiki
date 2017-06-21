@@ -4,8 +4,8 @@ Assuming a database table as:
 ```SQL
 CREATE TABLE [Customers] (
 	[Id] [int] IDENTITY(1, 1) NOT NULL,
-	[First Name] [nvarchar](50) NULL,
-	[Last Name] [nvarchar](50) NULL)
+	[First Name] [varchar](50) NULL,
+	[Last Name] [varchar](50) NULL)
 ```
 Assuming a C# model as:
 ```C#
