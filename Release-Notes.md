@@ -4,6 +4,7 @@
 BUG FIXES:
 * http://tabledependency.codeplex.com/workitem/72
 <hr/>
+
 **Release 6.0.0.0**<br/>
 BUG FIXES:
 * http://tabledependency.codeplex.com/workitem/64
