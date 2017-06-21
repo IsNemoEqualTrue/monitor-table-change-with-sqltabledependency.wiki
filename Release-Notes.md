@@ -12,10 +12,12 @@ BUG FIXES:
 * http://tabledependency.codeplex.com/workitem/68
 * http://tabledependency.codeplex.com/workitem/71
 * http://tabledependency.codeplex.com/workitem/70
+<hr/>
 
 **Release 5.3.0.0**<br/>
 BUG FIXES:
 * http://tabledependency.codeplex.com/discussions/662262
+<hr/>
 
 **Release 5.1.0.0**<br/>
 NEW FEATURES:
@@ -29,6 +31,7 @@ NEW FEATURES:
  
  var dep = new SqlTableDependency<Product>(connectionString, filter: whereCondition))
 ````
+<hr/>
 
 **Release 5.0.0.0**<br/>
 NEW FEATURES:
@@ -85,50 +88,62 @@ NEW FEATURES:
      tableDependency?.Dispose();
  }
 ````
+<hr/>
 
 **Release 4.8.6.0**<br/>
 BUG FIXES:
 * https://tabledependency.codeplex.com/workitem/57
+<hr/>
 
 **Release 4.8.5.0**<br/>
 BUG FIXES:
 * https://tabledependency.codeplex.com/workitem/55
+<hr/>
 
 **Release 4.8.4.0**<br/>
 BUG FIXES:
 * https://tabledependency.codeplex.com/discussions/660073
+<hr/>
 
 **Release 4.8.3.0**<br/>
 BUG FIXES:
 * https://tabledependency.codeplex.com/workitem/54
+<hr/>
 
 **Release 4.8.1.0**<br/>
 BUG FIXES:
 * https://tabledependency.codeplex.com/workitem/46
+<hr/>
 
 **Release 4.8.0.0**<br/>
 BUG FIXES:
 * http://tabledependency.codeplex.com/workitem/48
+<hr/>
 
 **Release 4.6.7.0**<br/>
 BUG FIXES:
 * http://tabledependency.codeplex.com/discussions/658146
+<hr/>
 
 **Release 4.6.6.0**<br/>
 BUG FIXES:
 * https://tabledependency.codeplex.com/workitem/42
+<hr/>
 
 **Release 4.6.5.0**<br/>
 BUG FIXES:
 *https://tabledependency.codeplex.com/workitem/41
+<hr/>
 
 **Release 4.6.4.0**<br/>
 BUG FIXES:
 * https://tabledependency.codeplex.com/workitem/40
+<hr/>
 
 **Release 4.6.3.0**<br/>
 BUG FIXES:
 * Internal fix to END Service Broker communication
+<hr/>
 
 **Release 4.6.2.0**<br/>
 BUG FIXES:
@@ -156,10 +171,12 @@ private static void TableDependency_OnStatusChanged(object sender, StatusChanged
     Console.WriteLine(@"Status: " + e.Status);
 }
 ````
+<hr/>
 
 **Release 4.6.0.0**<br/>
 NEW FEATURES:
 * Log system
+
 ````C#
 using (var tableDependency = new SqlTableDependency<Customer>(connectionString, "Customer"))
 {
@@ -180,57 +197,70 @@ using (var tableDependency = new SqlTableDependency<Customer>(connectionString, 
    tableDependency.Stop();
 }
 ````
+<hr/>
 
 **Release 4.5.7.0**<br/>
 BUG FIXES:
 * ISSUE https://tabledependency.codeplex.com/workitem/24
+<hr/>
 
 **Release 4.5.6.0**<br/>
 BUG FIXES:
 * ISSUE https://tabledependency.codeplex.com/workitem/27
+<hr/>
 
 **Release 4.5.5.0**<br/>
 BUG FIXES:
 * ISSUE https://tabledependency.codeplex.com/workitem/21
+<hr/>
 
 **Release 4.5.4.0**<br/>
 BUG FIXES:
 * ISSUE https://tabledependency.codeplex.com/workitem/29
 * ISSUE https://tabledependency.codeplex.com/workitem/22
+<hr/>
 
 **Release 4.5.3.0**<br/>
 BUG FIXES:
 * ISSUE https://tabledependency.codeplex.com/workitem/18
 * ISSUE https://tabledependency.codeplex.com/workitem/17
 * ISSUE https://tabledependency.codeplex.com/workitem/16
+<hr/>
 
 **Release 4.5.2.0**<br/>
 NEW FEATURES:
 * Events only when the value change https://tabledependency.codeplex.com/discussions/650517
+<hr/>
 
 **Release 4.5.1.4**<br/>
 BUG FIXES:
 * ISSUE http://tabledependency.codeplex.com/discussions/649610
+<hr/>
 
 **Release 4.5.1.3**<br/>
 BUG FIXES:
 * ISSUE https://tabledependency.codeplex.com/workitem/14
+<hr/>
 
 **Release 4.5.1.2**<br/>
 BUG FIXES:
 * ISSUE https://tabledependency.codeplex.com/workitem/10
+<hr/>
 
 **Release 4.5.1.1**<br/>
 BUG FIXES:
 * ISSUE https://tabledependency.codeplex.com/workitem/11
+<hr/>
 
 **Release 4.5.1.0**<br/>
 NEW FEATURES:
 * Possibility to define Encoding. By default this value is set to Encoding.Unicode.
+<hr/>
 
 **Release 4.5.0.0**<br/>
 NEW FEATURES:
 * Possibility to define DML database trigger, specifying INSERT, DELETE and or UPDATE. The following initialization will generate a trigger only for INSERT operations. This means that SqlTableDependency will receive notification about only Insert and Update operations.
+
 ````C#
   SqlTableDependency<Item> tableDependency = new SqlTableDependency<Item>(
     ConnectionString,
@@ -272,6 +302,7 @@ Possibility to define an UpdateOf list using lamba expression instead of List<st
     tableDependency.OnChanged += TableDependency_Changed;
     tableDependency.Start();
 ````
+<hr/>
 
 **Release 4.2.0.0**<br/>
 BUG FIXES:
@@ -279,15 +310,18 @@ BUG FIXES:
 
 CHANGES:
 * .NET Framework 4.5.1 OR later versions (MANDATORY)
+<hr/>
 
 **Release 4.1.1.0**<br/>
 BUG FIXES:
 * ISSUE https://tabledependency.codeplex.com/workitem/8
+<hr/>
 
 **Release 4.1.0.0**<br/>
 NEW FEATURES:
 * SqlTableDependency can accept a naming convention to use during its initialization. This means that it can reuse database Service Broker and Queue created previously. In case those objects are not present, SqlTableDependency create for you. In order to reuse Service Broker and Queue, create SqlTableDependency with automatic DatabaseObjectsTeardown constructor parameter set to false, in order to mantains the database objects when SqlTableDependency is disposed. 
 Here is an example:I create SqlTableDependency. Then the application is closed. Because SqlTableDependency was create with automatic DatabaseObjectsTeardown = false, the queue is still alive and can continue to receive change notification and queuing the messages.
+
 ````C#
     var namingToUse = "CustomNaming";
 
@@ -313,6 +347,7 @@ When the application restart we simply specify the same database object naming c
         ....
     }
 ````
+<hr/>
 
 **Version 4.0.0.0**<br/>
 NEW FEATURES:
