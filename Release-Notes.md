@@ -1,36 +1,36 @@
-SqlTableDependency Release Notes
-Release 6.1.0.0
+# SqlTableDependency Release Notes
 
-BUG FIXES:
-http://tabledependency.codeplex.com/workitem/72
-Release 6.0.0.0
+**Release 6.1.0.0**
+BUG FIXES:<br/>
+* http://tabledependency.codeplex.com/workitem/72
 
-BUG FIXES:
-http://tabledependency.codeplex.com/workitem/64
-http://tabledependency.codeplex.com/workitem/67
-http://tabledependency.codeplex.com/workitem/68
-http://tabledependency.codeplex.com/workitem/71
-http://tabledependency.codeplex.com/workitem/70
-Release 5.3.0.0
+**Release 6.0.0.0**
+BUG FIXES:<br/>
+* http://tabledependency.codeplex.com/workitem/64
+* http://tabledependency.codeplex.com/workitem/67
+* http://tabledependency.codeplex.com/workitem/68
+* http://tabledependency.codeplex.com/workitem/71
+* http://tabledependency.codeplex.com/workitem/70
 
-BUG FIXES:
-http://tabledependency.codeplex.com/discussions/662262
-Release 5.1.0.0
+**Release 5.3.0.0**
+BUG FIXES:<br/>
+* http://tabledependency.codeplex.com/discussions/662262
 
-NEW FEATURES:
-Support for SQL Server 2008 R2
-WHERE condition for filtering notifications: Please refer to https://sqltabledependencywhere.codeplex.com
-
-// Define WHERE filter specifing the WHERE condition
+**Release 5.1.0.0**
+NEW FEATURES:<br/>
+* Support for SQL Server 2008 R2
+* WHERE condition for filtering notifications: Please refer to https://sqltabledependencywhere.codeplex.com
+``C#
+ // Define WHERE filter specifing the WHERE condition
  Expression<Func<Product, bool>> expression = p => (p.CategoryId == 1 || p.CategoryId == 2) && p.ItemsInStock <= 10;
  
  ITableDependencyFilter whereCondition = new SqlTableDependencyFilter<Product>(expression);
  
  var dep = new SqlTableDependency<Product>(connectionString, filter: whereCondition))
+``
 
-Release 5.0.0.0
-
-NEW FEATURES:
+**Release 5.0.0.0**
+NEW FEATURES:<br/>
 Stop() and Start(): When SqlTableDependency host program crashes or stops, the SqlTableDependency stops tracking the changes and all the database objects 
 created by SqlTableDependency are deleted. Since all the objects are deleted when the program stops, we are losing track of all the changes that happened since 
 the program was down.
