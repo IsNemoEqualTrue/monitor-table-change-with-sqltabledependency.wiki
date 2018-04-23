@@ -3,7 +3,9 @@ In case our table has a name different from Model:
 CREATE SCHEMA [Transaction]
 GO
 
-CREATE TABLE [Transaction].[Items] (TransactionItemId uniqueidentifier NULL, Description nvarchar(50) NOT NULL)
+CREATE TABLE [Transaction].[Items] (
+    TransactionItemId uniqueidentifier NULL, 
+    Description nvarchar(50) NOT NULL)
 GO
 ```
 We can use Code First Data Annotations to achieve mapping:
