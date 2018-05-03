@@ -4,9 +4,6 @@ Specify in constructor a DmlTriggerType enum value:
 ```C#
 var tableDependency = new SqlTableDependency<Customer>(
     ConnectionString,
-    TableName,
-    null,
-    null,
-    DmlTriggerType.Insert,
-    true);
+    tableName: TableName,
+    notifyOn: DmlTriggerType.Insert);
 ```
