@@ -3,8 +3,12 @@ In case our model has a different name from table and we cannot use Code First D
     string ConnectionString = "data source=.;initial catalog=myDB;integrated security=True";
 
     string tableName = "Clients";
+    string schemaName = "dbo";
 
-    using(var tableDependency = new SqlTableDependency<Customers>(ConnectionString, tableName))
+    using(var tableDependency = new SqlTableDependency<Customers>(
+        ConnectionString, 
+        schemaName: schemaName, 
+        tableName: tableName))
     {
         tableDependency.OnChanged += TableDependency_Changed;
         tableDependency.Start();
