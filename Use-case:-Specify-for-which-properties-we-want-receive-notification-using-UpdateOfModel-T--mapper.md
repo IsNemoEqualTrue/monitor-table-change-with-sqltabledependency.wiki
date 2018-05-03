@@ -25,7 +25,7 @@ In order to receive notifications only when Name column is change, the following
 
     var tableDependency= new SqlTableDependency<Person>(
         ConnectionString, 
-        updateOfModel);
+        updateOf: updateOfModel);
 
    tableDependency.OnChanged += TableDependency_Changed;
    tableDependency.Start();
