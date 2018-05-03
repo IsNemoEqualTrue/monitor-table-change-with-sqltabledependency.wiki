@@ -19,12 +19,17 @@ Assuming a C# model as:
 
 In order to receive notifications containing record's values changed, inserted or deleted, the following code can be used:
 ```C#
+var tableName = "Customers";
+
 var mapper = new ModelToTableMapper<Customer>();
 mapper.AddMapping(c => c.Name, "First Name");
 mapper.AddMapping(c => c.Surname, "Last Name");
 
-var tableName = "Customers";
-var tableDependency = new SqlTableDependency<Customer>(connectionString, tableName, mapper);
+var tableDependency = new SqlTableDependency<Customer>(
+    connectionString, 
+    tableName: tableName, 
+    mapper: mapper);
+
 tableDependency.OnChanged += TableDependency_Changed;
 tableDependency.Start();
 ```
