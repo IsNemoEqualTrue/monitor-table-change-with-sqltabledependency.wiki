@@ -1,6 +1,7 @@
 # SqlTableDependency Release Notes
 
 **Release 7.1.0.0**<br/>
+BUG FIXES:
 * https://github.com/christiandelbianco/monitor-table-change-with-sqltabledependency/issues/57
 <hr/>
 
