@@ -5,7 +5,7 @@ With sincerity,
 _Christian Del Bianco_
 
 ## Improvements and Issues resolutions
-Code improvement by Florian Gerlinghoff (https://github.com/Flogex)
+For code improvement https://github.com/christiandelbianco/monitor-table-change-with-sqltabledependency/pull/63 thanks to Florian Gerlinghoff (https://github.com/Flogex)
 ***
 For resolution of https://tabledependency.codeplex.com/workitem/22 thanks to Scott Elgram, from Senior Software Engineer at DealerSocket, Inc and Pavlo Leheta, <pavlo.leheta@gmail.com>
 ***
