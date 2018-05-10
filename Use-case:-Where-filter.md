@@ -12,11 +12,7 @@ public class Category
         public decimal Price { get; set; }
 }
 ```
-Install NuGet package:
-
-[![IMAGE ALT TEXT HERE](https://github.com/christiandelbianco/monitor-table-change-with-sqltabledependency/blob/master/NuGetPackageFilter.png)](https://www.nuget.org/packages/SqlTableDependencyFilter/)
-
-After that, prepare your linq expression to filter data:
+After that, prepare your LINQ expression to filter data:
 ```C#
 SqlTableDependency<Category> tableDependency = null;
 
