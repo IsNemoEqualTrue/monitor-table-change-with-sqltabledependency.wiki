@@ -1,8 +1,15 @@
 # SqlTableDependency Release Notes
 
+**Release 7.3.0.0**<br/>
+BUG FIXES:
+* https://github.com/christiandelbianco/monitor-table-change-with-sqltabledependency/issues/66
+* https://github.com/christiandelbianco/monitor-table-change-with-sqltabledependency/issues/65
+<hr/>
+
 **Release 7.2.0.0**<br/>
 BUG FIXES:
 * https://github.com/christiandelbianco/monitor-table-change-with-sqltabledependency/issues/58
+<hr/>
 
 ADD FEATURES:
 * TableDependency.SqlClient.Where.dll for sql WHERE condition creation
