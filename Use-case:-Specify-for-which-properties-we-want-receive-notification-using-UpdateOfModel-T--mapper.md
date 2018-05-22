@@ -31,4 +31,4 @@ In order to receive notifications only when Name column is change, the following
    tableDependency.Start();
    ...
 ```
-A notification will be received only when a change on Person.Name table column happen.
+A notification will be received **only** when a change on Person.Name table column happen.
