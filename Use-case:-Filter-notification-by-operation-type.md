@@ -7,3 +7,4 @@ var tableDependency = new SqlTableDependency<Customer>(
     tableName: TableName,
     notifyOn: DmlTriggerType.Insert);
 ```
+In this example, we will get a notification **only** in case of INSERT.
