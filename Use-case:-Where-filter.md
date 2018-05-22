@@ -36,7 +36,7 @@ finally
 ```
 
 ## Code your ITableDependencyFilter's implementation
-Translate methos must return a valid T-SQL where condition.
+Translate method **must return a valid T-SQL where condition**.
 ```C#
 public class CustomSqlTableDependencyFilter : ITableDependencyFilter
 {
@@ -54,7 +54,7 @@ public class CustomSqlTableDependencyFilter : ITableDependencyFilter
 }
 ```
 
-Then assign your ITableDependencyFilter's implementation to SqlTableDependency's filter contructor property. The following code will produce a WHERE condition as Id >= 2 that will be added to the SqlTableDependency database table trigger:
+Then assign your ITableDependencyFilter's implementation to SqlTableDependency's filter constructor property. The following code will produce a WHERE condition as Id >= 2 that will be added to the SqlTableDependency database table trigger:
 ```C#
 SqlTableDependency<Category> tableDependency = null;
 
