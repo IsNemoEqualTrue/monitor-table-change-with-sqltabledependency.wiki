@@ -1,4 +1,4 @@
-In order to get the old value too, simply set includeOldValues = true and retrieve the old value in OnChanged event handler:
+In order to get the old value too, simply set includeOldValues = true and retrieve the old value in OnChanged event handler as shown below:
 
 ```C#
     string ConnectionString = "data source=.;initial catalog=myDB;integrated security=True";
