@@ -1,3 +1,6 @@
+## Release notes
+[Release notes](https://github.com/christiandelbianco/monitor-table-change-with-sqltabledependency/wiki/Release-Notes)
+
 ## Examples
 Here are some examples of application getting notification on record table change. After downoad the example, plese remember to update SqlTableDependency nuget package:
 
