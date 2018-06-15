@@ -23,5 +23,5 @@ This section reports some use cases examples:
 * [Apply filter based on WHERE condition.](https://github.com/christiandelbianco/monitor-table-change-with-sqltabledependency/wiki/Use-case:-Where-filter)
 * [Include old values.](https://github.com/christiandelbianco/monitor-table-change-with-sqltabledependency/wiki/Include-old-values)
 
-## Contributors
-* [Contributor List](https://github.com/christiandelbianco/monitor-table-change-with-sqltabledependency/wiki/Contributors)
+## Contributions
+* [Contributors page](https://github.com/christiandelbianco/monitor-table-change-with-sqltabledependency/wiki/Contributors)
