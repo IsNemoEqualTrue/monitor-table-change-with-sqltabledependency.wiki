@@ -13,7 +13,7 @@ For resolution of https://tabledependency.codeplex.com/workitem/27 thanks to Jos
 ***
 For resolution of https://tabledependency.codeplex.com/workitem/48 thanks to Antonino Parisi, Senior Software Engineer at M.I.S. Ltd <tabman83@gmail.com>. He was able to discover cause of this difficult problem, leading me to find the solution. Thanks again Antonino!
 ***
-For resolution of https://tabledependency.codeplex.com/workitem/46 thanks to Darek Danielewski, Codescoler. Twitter: @Dydek, Public profile: https://www.linkedin.com/in/ddanielewski. He was able to discover the cause a difficult problem and also supply a solution. Many thank Darek!
+For resolution of https://tabledependency.codeplex.com/workitem/46 thanks to Darek Danielewski, Codescoler. Twitter: @Dydek, Public profile: https://www.linkedin.com/in/ddanielewski. He was able to discover the cause a difficult problem and also supply a solution. Thank Darek!
 ***
 For resolution of https://tabledependency.codeplex.com/workitem/57 thanks to Praxmarer Martin, <ma_praxmarer@hotmail.com>
 He found by himself the correct solution of this issue.
