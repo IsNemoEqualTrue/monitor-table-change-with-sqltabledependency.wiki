@@ -24,4 +24,4 @@ This section reports some use cases examples:
 * [Include old values.](https://github.com/christiandelbianco/monitor-table-change-with-sqltabledependency/wiki/Include-old-values)
 
 ## Contributors
-[Contributor List](https://github.com/christiandelbianco/monitor-table-change-with-sqltabledependency/wiki/Contributors)
+* [Contributor List](https://github.com/christiandelbianco/monitor-table-change-with-sqltabledependency/wiki/Contributors)
