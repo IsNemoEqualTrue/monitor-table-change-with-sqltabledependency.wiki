@@ -2,7 +2,7 @@
 * [Release notes](https://github.com/christiandelbianco/monitor-table-change-with-sqltabledependency/wiki/Release-Notes)
 
 ## Examples
-Here are some examples of application getting notification on record table change. After downoad the example, plese remember to update SqlTableDependency nuget package:
+Here are some examples of application getting notification on record table change. After download the example, please remember to update SqlTableDependency NuGet package:
 
 * [Monitor table change with WPF and WCF](https://github.com/christiandelbianco/Monitor-table-change-with-WPF-WCF-sqltabledependency): This example show how to keep up to date a grid containing some stocks data. That grid has been automatically updated whenever a record change using database notifications. This notification contains new values for the modified table record.
 * [Monitor table change with MVC, SignalR and jQuery](https://github.com/christiandelbianco/monitor-table-change-with-mvc-signalR-jquery-sqltabledependency): This example show how to keep up to date a table containing some stocks data. That table has been automatically updated whenever a record change using database notifications. This notification contains new values for the modified table record.
@@ -22,3 +22,6 @@ This section reports some use cases examples:
 * [Get Status.](https://github.com/christiandelbianco/monitor-table-change-with-sqltabledependency/wiki/Use-case:-Status-change)
 * [Apply filter based on WHERE condition.](https://github.com/christiandelbianco/monitor-table-change-with-sqltabledependency/wiki/Use-case:-Where-filter)
 * [Include old values.](https://github.com/christiandelbianco/monitor-table-change-with-sqltabledependency/wiki/Include-old-values)
+
+## Contributors
+[Contributor List](https://github.com/christiandelbianco/monitor-table-change-with-sqltabledependency/wiki/Contributors)
