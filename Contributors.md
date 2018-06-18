@@ -22,4 +22,4 @@ For .NET CORE migration special thanks to Andrea Luciano Ninni, https://www.link
 ***
 For resolution of https://tabledependency.codeplex.com/workitem/72 thanks to Francesco Capaldi, Senior Software Developer @ Apiweb s.r.l. <f.capaldi@apiweb.info>
 ***
-For resolution of https://github.com/christiandelbianco/monitor-table-change-with-sqltabledependency/issues/75 thank you very much to Francois Botha, able to find and solve this issue.
+For resolution of https://github.com/christiandelbianco/monitor-table-change-with-sqltabledependency/issues/75 thank you very much to [Francois Botha](https://github.com/igitur) able to find and solve this issue.
