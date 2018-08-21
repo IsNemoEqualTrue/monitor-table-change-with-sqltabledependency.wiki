@@ -1,6 +1,6 @@
 # SqlTableDependency Release Notes
 
-**Release 8.0.0.0**<br/>
+**Release 8.5.0.0**<br/>
 * Support for .NET Core 2.0
 * https://github.com/christiandelbianco/monitor-table-change-with-sqltabledependency/pull/89
 * https://github.com/christiandelbianco/monitor-table-change-with-sqltabledependency/pull/83
@@ -9,6 +9,7 @@
 * https://github.com/christiandelbianco/monitor-table-change-with-sqltabledependency/pull/77
 * https://github.com/christiandelbianco/monitor-table-change-with-sqltabledependency/pull/76
 * https://github.com/christiandelbianco/monitor-table-change-with-sqltabledependency/pull/63
+* Solution Refactoring: TableDependency and TableDependency Where are now part of SqlTableDependency project.
 <hr/>
 
 **Release 7.5.0.0**<br/>
