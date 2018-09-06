@@ -1,6 +1,16 @@
 # SqlTableDependency Release Notes
 
+**Release 8.5.2.0**<br/>
+BUG FIXES:
+* https://github.com/christiandelbianco/monitor-table-change-with-sqltabledependency/issues/93#issuecomment-418359479
+<hr/>
+
+**Release 8.5.1.0**<br/>
+* Issue on NuGet package. No code issues.
+<hr/>
+
 **Release 8.5.0.0**<br/>
+NEW FEATURES:
 * Support for .NET Core 2.0, .Net Standard 2.0
 * https://github.com/christiandelbianco/monitor-table-change-with-sqltabledependency/pull/89
 * https://github.com/christiandelbianco/monitor-table-change-with-sqltabledependency/pull/83
