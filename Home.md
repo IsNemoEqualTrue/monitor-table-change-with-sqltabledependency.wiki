@@ -23,5 +23,8 @@ This section reports some use cases examples:
 * [Apply filter based on WHERE condition.](https://github.com/christiandelbianco/monitor-table-change-with-sqltabledependency/wiki/Use-case:-Where-filter)
 * [Include old values.](https://github.com/christiandelbianco/monitor-table-change-with-sqltabledependency/wiki/Include-old-values)
 
+## Limitations
+SqlTableDependency does not consider an empty string different from a blank string; example: '' and '  ' are considered identical. This means that in there is case of update from '' to '  ' and vice versa, this change it will not be notified. 
+
 ## Contributions
 * [Contributors page](https://github.com/christiandelbianco/monitor-table-change-with-sqltabledependency/wiki/Contributors)
