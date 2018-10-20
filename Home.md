@@ -24,7 +24,7 @@ This section reports some use cases examples:
 * [Include old values.](https://github.com/christiandelbianco/monitor-table-change-with-sqltabledependency/wiki/Include-old-values)
 
 ## Limitations
-SqlTableDependency does not consider an empty string different from a blank string; example: '' and '  ' are considered identicals. This means that in there is case of update from '' to '  ' and vice versa, this change it will not be notified. Save is true for NULL and empty string.
+SqlTableDependency does not consider an empty string different from a string containing only spaces; example: '' and '   ' are considered eguals. This means that in there is case of update from '' to '  ' - and vice versa - this change it will not be notified. Same is true for NULL and empty string.
 
 ## Contributions
 * [Contributors page](https://github.com/christiandelbianco/monitor-table-change-with-sqltabledependency/wiki/Contributors)
