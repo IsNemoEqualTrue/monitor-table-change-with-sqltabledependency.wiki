@@ -2,7 +2,9 @@
 
 **Release 8.5.2.0**<br/>
 BUG FIXES:
-* https://github.com/christiandelbianco/monitor-table-change-with-sqltabledependency/issues/93#issuecomment-418359479
+* https://github.com/christiandelbianco/monitor-table-change-with-sqltabledependency/issues/93
+* https://github.com/christiandelbianco/monitor-table-change-with-sqltabledependency/issues/110
+* https://github.com/christiandelbianco/monitor-table-change-with-sqltabledependency/issues/100
 <hr/>
 
 **Release 8.5.1.0**<br/>
