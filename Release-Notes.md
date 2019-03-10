@@ -1,5 +1,10 @@
 # SqlTableDependency Release Notes
 
+**Release 8.5.4.0**<br/>
+BUG FIXES:
+* https://github.com/christiandelbianco/monitor-table-change-with-sqltabledependency/issues/124
+<hr/>
+
 **Release 8.5.3.0**<br/>
 BUG FIXES:
 * https://github.com/christiandelbianco/monitor-table-change-with-sqltabledependency/issues/117
