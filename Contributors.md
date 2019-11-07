@@ -7,9 +7,7 @@ _Christian Del Bianco_
 ## Info
 David Green reported me that he was able to make SqlTableDependency works on databases that were created before SQL 2008 R2 by running the following command:
 
-'''SQL
-ALTER AUTHORIZATION ON DATABASE::(database name here) TO sa;
-'''SQL
+`ALTER AUTHORIZATION ON DATABASE::(database name here) TO sa;`
 
 As i do not have any SQL server instance lower then < 2008 R2, was not possible for me to test.
 
