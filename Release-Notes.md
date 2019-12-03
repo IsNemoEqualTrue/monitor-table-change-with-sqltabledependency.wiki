@@ -1,5 +1,10 @@
 # SqlTableDependency Release Notes
 
+**Release 8.5.5.0**<br/>
+BUG FIXES:
+* Drop DB object in case Start() method fails before call to watch dog
+<hr/>
+
 **Release 8.5.4.0**<br/>
 BUG FIXES:
 * https://github.com/christiandelbianco/monitor-table-change-with-sqltabledependency/issues/146
