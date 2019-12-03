@@ -1,5 +1,9 @@
 # SqlTableDependency Release Notes
 
+**Release 8.5.6.0**<br/>
+Sorry guys, i forgot an important thing in previous version.
+<hr/>
+
 **Release 8.5.5.0**<br/>
 BUG FIXES:
 * Drop DB object in case Start() method fails before call to watch dog
