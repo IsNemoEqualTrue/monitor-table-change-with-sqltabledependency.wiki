@@ -1,7 +1,7 @@
 # SqlTableDependency Release Notes
 
 **Release 8.5.6.0**<br/>
-Sorry guys, i forgot an important thing in previous version.
+* Sorry guys, i forgot an important thing in previous version.
 <hr/>
 
 **Release 8.5.5.0**<br/>
