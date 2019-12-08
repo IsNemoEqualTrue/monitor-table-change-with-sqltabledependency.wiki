@@ -6,7 +6,7 @@
 
 **Release 8.5.5.0**<br/>
 BUG FIXES:
-* Drop DB object in case Start() method fails before call to watch dog
+* Drop DB object in case Start() method fails before calling watch dog
 <hr/>
 
 **Release 8.5.4.0**<br/>
