@@ -12,7 +12,7 @@ David Green reported me that he was able to make SqlTableDependency works on dat
 As i do not have any SQL server instance lower then < 2008 R2, was not possible for me to test.
 
 ## Improvements and Issues resolutions
-For detecting the big https://github.com/christiandelbianco/monitor-table-change-with-sqltabledependency/issues/170 and suggesting me how to fix, thanks to Paul Cashmore, Head of Development and Slater and Gordon Group (a law firm).
+For detecting the bug https://github.com/christiandelbianco/monitor-table-change-with-sqltabledependency/issues/170 and suggesting me how to fix, thanks to Paul Cashmore, Head of Development and Slater and Gordon Group (a law firm).
 ***
 For code improvement https://github.com/christiandelbianco/monitor-table-change-with-sqltabledependency/pull/63 thanks to Florian Gerlinghoff (https://github.com/Flogex)
 ***
